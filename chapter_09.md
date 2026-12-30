@@ -1,10 +1,8 @@
 ---
 title: "SURA YA 9. MTAALA WA MASOMO NA DINI ZAO WAGOGO"
-title_in_english: "Chapter 9. Schooling and Religions of the Wagogo"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Aurélia Ferrari and Mathieu Roy
 book: "Ugogo na Ardhi Yake"
-book_title_in_english: "Ugogo and Its Land"
 publisher: DL2A Buluu Publishing, 2014
 isbn: 979-10-92789-20-1
 pages: 71-79
@@ -16,11 +14,11 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772285
 license: CC BY 4.0
 ---
 
-[← Chapter 8. The Economy of Ugogo](chapter_08.md) | [Contents](README.md) | [Chapter 10. The Author's Commitment to Ugogo →](chapter_10.md)
+[← SURA YA 8. HALI YA IKTISADI KATIKA NCHI ZA UGOGO](chapter_08.md) | [Contents](README.md) | [SURA YA 10. ITIKADI YA MTUNGAJI WA KITABU HIKI NA NCHI YA UGOGO →](chapter_10.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772279
 
-Text of pages 71 to 79 of *Ugogo na Ardhi Yake*, Ugogo and Its Land, by Mathias E. Mnyampala, edited by Aurélia Ferrari and Mathieu Roy. The mark [p. N] shows where printed page N begins. The text is given as printed. The printed book is still on sale: https://www.dl2a.eu/fiche/ugogo-na-ardhi-yake. To cite a passage, cite the book with its page: Mnyampala, M. E. (2014). *Ugogo na Ardhi Yake* (A. Ferrari & M. Roy, Eds.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738988
+Text of pages 71 to 79 of *Ugogo na Ardhi Yake*, by Mathias E. Mnyampala, edited by Aurélia Ferrari and Mathieu Roy. The mark [p. N] shows where printed page N begins. The text is given as printed. The printed book is still on sale: https://www.dl2a.eu/fiche/ugogo-na-ardhi-yake. To cite a passage, cite the book with its page: Mnyampala, M. E. (2014). *Ugogo na Ardhi Yake* (A. Ferrari & M. Roy, Eds.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738988
 
 Marks used by the editors: an asterisk stands for letters missing from the damaged manuscript; \</1\>, \</2\> and following show where each page of the manuscript ends.
 
@@ -120,4 +118,4 @@ Kwa hivi sasa kipimo cha maendeleo ya ustaarabu wa kisasa umeanza kwa nguvu sana
 
 ---
 
-[← Chapter 8. The Economy of Ugogo](chapter_08.md) | [Contents](README.md) | [Chapter 10. The Author's Commitment to Ugogo →](chapter_10.md)
+[← SURA YA 8. HALI YA IKTISADI KATIKA NCHI ZA UGOGO](chapter_08.md) | [Contents](README.md) | [SURA YA 10. ITIKADI YA MTUNGAJI WA KITABU HIKI NA NCHI YA UGOGO →](chapter_10.md)

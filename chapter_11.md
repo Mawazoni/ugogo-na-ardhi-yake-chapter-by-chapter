@@ -1,10 +1,8 @@
 ---
 title: "SURA YA 11. MAONGOZI YA SERIKALI KUU NA YA WENYEJI KATIKA UGOGO"
-title_in_english: "Chapter 11. Central and Local Government in Ugogo"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Aurélia Ferrari and Mathieu Roy
 book: "Ugogo na Ardhi Yake"
-book_title_in_english: "Ugogo and Its Land"
 publisher: DL2A Buluu Publishing, 2014
 isbn: 979-10-92789-20-1
 pages: 107-115
@@ -16,11 +14,11 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772285
 license: CC BY 4.0
 ---
 
-[← Chapter 10. The Author's Commitment to Ugogo](chapter_10.md) | [Contents](README.md) | [History of the Manuscript and of the Edition, and Bibliography →](history_and_bibliography.md)
+[← SURA YA 10. ITIKADI YA MTUNGAJI WA KITABU HIKI NA NCHI YA UGOGO](chapter_10.md) | [Contents](README.md) | [History of the Manuscript and of the Edition, and Bibliography →](history_and_bibliography.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772283
 
-Text of pages 107 to 115 of *Ugogo na Ardhi Yake*, Ugogo and Its Land, by Mathias E. Mnyampala, edited by Aurélia Ferrari and Mathieu Roy. The mark [p. N] shows where printed page N begins. The text is given as printed. The printed book is still on sale: https://www.dl2a.eu/fiche/ugogo-na-ardhi-yake. To cite a passage, cite the book with its page: Mnyampala, M. E. (2014). *Ugogo na Ardhi Yake* (A. Ferrari & M. Roy, Eds.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738988
+Text of pages 107 to 115 of *Ugogo na Ardhi Yake*, by Mathias E. Mnyampala, edited by Aurélia Ferrari and Mathieu Roy. The mark [p. N] shows where printed page N begins. The text is given as printed. The printed book is still on sale: https://www.dl2a.eu/fiche/ugogo-na-ardhi-yake. To cite a passage, cite the book with its page: Mnyampala, M. E. (2014). *Ugogo na Ardhi Yake* (A. Ferrari & M. Roy, Eds.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738988
 
 Marks used by the editors: an asterisk stands for letters missing from the damaged manuscript; \</1\>, \</2\> and following show where each page of the manuscript ends.
 
@@ -72,4 +70,4 @@ Pia idara ya Utabibu imekwisha tujengea Hospitali za Kati na vituo vya mambo ya 
 
 ---
 
-[← Chapter 10. The Author's Commitment to Ugogo](chapter_10.md) | [Contents](README.md) | [History of the Manuscript and of the Edition, and Bibliography →](history_and_bibliography.md)
+[← SURA YA 10. ITIKADI YA MTUNGAJI WA KITABU HIKI NA NCHI YA UGOGO](chapter_10.md) | [Contents](README.md) | [History of the Manuscript and of the Edition, and Bibliography →](history_and_bibliography.md)
