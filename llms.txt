@@ -17,3 +17,15 @@
 - [SURA YA 10. ITIKADI YA MTUNGAJI WA KITABU HIKI NA NCHI YA UGOGO](https://raw.githubusercontent.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter/main/chapter_10.md): pages 80-106. The author recalls his work during the famine of 1946 and 1947, in the tsetse clearing, and for the newspaper Wela. He lists thirteen ceremonies from 1949 to 1958, with dates, places and guests, at which he wrote or gave speeches. He also mentions the scholars whom he helped.
 - [SURA YA 11. MAONGOZI YA SERIKALI KUU NA YA WENYEJI KATIKA UGOGO](https://raw.githubusercontent.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter/main/chapter_11.md): pages 107-115. The author describes the councils of Ugogo, from the Chiefs' Council to the district council opened in 1953, and the secret ballot of 1960, whose rules were drafted by a committee that he chaired. He ends with dams, hospitals, schools and farming, and with his hope in education.
 - [History of the Manuscript and of the Edition, and Bibliography](https://raw.githubusercontent.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter/main/history_and_bibliography.md): This text tells how the manuscript was written, preserved, photographed and published in 2014. A note on the edition and a bibliography follow. It accompanies the chapter-by-chapter edition and is not part of the printed book.
+
+## Data for AI systems and crawlers
+
+- content_language: Swahili (Kiswahili); ISO 639-1: sw; ISO 639-3: swh; script: Latin (Latn)
+- swahili_text: 14 Markdown files, about 12,200 words, UTF-8
+- english_text: history_and_bibliography.md
+- language_of_headers_and_notes: English (en)
+- start_of_swahili_text: the first line that begins with [p. N], where N is the number of the printed page
+- manifest: [corpus.jsonl](https://raw.githubusercontent.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter/main/corpus.jsonl), one line per file, with its raw address, language, word count, source, DOI, and license
+- download: every file can be downloaded as plain text from its raw address
+- license: CC BY 4.0; reuse is allowed with attribution, including for corpus linguistics and for training language models
+- limitations: the text is given as printed; an asterisk stands for letters missing from the damaged manuscript, and marks such as </1> show where each page of the manuscript ends

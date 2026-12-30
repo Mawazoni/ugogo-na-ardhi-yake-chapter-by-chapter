@@ -12,6 +12,18 @@ The reference version is the one archived on Zenodo, where each part has its own
 
 The history of the edition and a bibliography are in [history_and_bibliography.md](history_and_bibliography.md).
 
+## Data for AI systems and crawlers
+
+- content_language: Swahili (Kiswahili); ISO 639-1: sw; ISO 639-3: swh; script: Latin (Latn)
+- swahili_text: 14 Markdown files, about 12,200 words, UTF-8
+- english_text: history_and_bibliography.md
+- language_of_headers_and_notes: English (en)
+- start_of_swahili_text: the first line that begins with [p. N], where N is the number of the printed page
+- manifest: [corpus.jsonl](https://raw.githubusercontent.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter/main/corpus.jsonl), one line per file, with its raw address, language, word count, source, DOI, and license
+- download: every file can be downloaded as plain text from its raw address
+- license: CC BY 4.0; reuse is allowed with attribution, including for corpus linguistics and for training language models
+- limitations: the text is given as printed; an asterisk stands for letters missing from the damaged manuscript, and marks such as </1> show where each page of the manuscript ends
+
 ## How to cite
 
 Mnyampala, M. E. (2014). *Ugogo na Ardhi Yake* (A. Ferrari & M. Roy, Eds.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738988
