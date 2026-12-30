@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "To cite this text, please cite the book."
+title: "Ugogo na Ardhi Yake"
+authors:
+  - family-names: Mnyampala
+    given-names: "Mathias E."
+doi: "10.5281/zenodo.19738988"
+repository-code: "https://github.com/Mawazoni/ugogo-na-ardhi-yake-chapter-by-chapter"
+license: CC-BY-4.0
+preferred-citation:
+  type: book
+  title: "Ugogo na Ardhi Yake"
+  authors:
+    - family-names: Mnyampala
+      given-names: "Mathias E."
+  editors:
+    - family-names: Ferrari
+      given-names: Aurélia
+    - family-names: Roy
+      given-names: Mathieu
+      orcid: "https://orcid.org/0000-0001-7684-4355"
+  publisher:
+    name: "DL2A Buluu Publishing"
+  isbn: "979-10-92789-20-1"
+  year: 2014
+  doi: "10.5281/zenodo.19738988"
