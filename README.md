@@ -10,7 +10,7 @@ The reference version is the one archived on Zenodo, where each part has its own
 - Community *Chapter by Chapter*, with the PDF and the text of each part: https://zenodo.org/communities/ugogo-na-ardhi-yake-chapter-by-chapter
 - Description and inventory of the complete digital archives of Mathias E. Mnyampala: https://doi.org/10.5281/zenodo.25769668
 
-The history of the edition, the list of corrections and a bibliography are in [history_and_bibliography.md](history_and_bibliography.md).
+The history of the edition and a bibliography are in [history_and_bibliography.md](history_and_bibliography.md).
 
 ## How to cite
 

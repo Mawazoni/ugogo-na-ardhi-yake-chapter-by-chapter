@@ -31,9 +31,7 @@ Mathieu Roy listed the text as unpublished in his doctoral thesis, defended in 2
 
 The printed book is still on sale: https://www.dl2a.eu/fiche/ugogo-na-ardhi-yake
 
-## Corrections
-
-The text is given as printed. The six tables, printed as images in the book, have been transcribed.
+The six tables, printed as images in the book, have been transcribed.
 
 ## Bibliography
 
